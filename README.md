@@ -18,7 +18,7 @@ I build and run **LLM systems in production**: agents and RAG, backend, cloud in
 ### Publications
 
 - [AKCIT at SemEval-2026 Task 13: Cross-Language Detection of LLM-Generated Code](https://aclanthology.org/2026.semeval-1.417/) (SemEval 2026, ACL)
-- Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment (ENIAC 2026, SBC)
+- [Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment](https://sol.sbc.org.br/index.php/eniac/article/view/46973) (ENIAC 2026, SBC)
 
 ### Stack
 

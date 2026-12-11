@@ -13,7 +13,7 @@ I build and run **LLM systems in production**: agents and RAG, backend, cloud in
 - 🔬 Evaluating how tool feedback (validate, plan, OPA, sandbox) helps LLM agents write Terraform: [iac-agent-eval-harness](https://github.com/josericardo-fo/iac-agent-eval-harness)
 - 🧑‍🏫 Organizing UFG study groups on NLP and MLOps
 - 🕹️ Translating the open-source game [PokéRogue](https://github.com/pagefaultgames/pokerogue) into Brazilian Portuguese
-- 🎓 Finishing my B.Sc. in Artificial Intelligence at UFG (Dec. 2026)
+- 🎓 Graduated with a B.Sc. in Artificial Intelligence from UFG (Dec. 2026)
 
 ### Publications
 
